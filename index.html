@@ -3,34 +3,77 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find Logan Pepper's music on YouTube, Spotify, Apple Music, and SoundCloud.">
     <title>Logan Pepper Music</title>
     <link rel="stylesheet" href="styles.css">
   </head>
 
   <body>
     <main>
-      <h1>Logan Pepper</h1>
-      <p>Singer • Songwriter • Musician</p>
+      <header>
+        <p class="kicker">SINGER • SONGWRITER • MUSICIAN</p>
+        <h1>Logan Pepper<span aria-hidden="true">_</span></h1>
+        <p class="intro">Listen. Watch. Follow the music.</p>
+      </header>
 
-      <nav>
+      <nav aria-label="Page sections">
         <a href="#music">Music</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </nav>
 
       <section id="music">
-        <h2>Music</h2>
+        <h2>Music &amp; listening</h2>
+        <div class="links">
+          <a href="https://open.spotify.com/artist/2Q5wF8G8PZXbkT0DCGtArd" target="_blank" rel="noopener noreferrer">
+            <span>01</span>
+            <strong>Spotify</strong>
+            <small>Listen now →</small>
+          </a>
+
+          <a href="https://music.apple.com/us/artist/logan-pepper/1587446802" target="_blank" rel="noopener noreferrer">
+            <span>02</span>
+            <strong>Apple Music</strong>
+            <small>Listen now →</small>
+          </a>
+
+          <a href="https://www.youtube.com/@LoganPepperMusic" target="_blank" rel="noopener noreferrer">
+            <span>03</span>
+            <strong>YouTube</strong>
+            <small>Watch &amp; listen →</small>
+          </a>
+
+          <a href="https://soundcloud.com/logan-pepper" target="_blank" rel="noopener noreferrer">
+            <span>04</span>
+            <strong>SoundCloud</strong>
+            <small>Hear more →</small>
+          </a>
+
+          <a href="https://linktr.ee/loganpepper" target="_blank" rel="noopener noreferrer">
+            <span>05</span>
+            <strong>All links</strong>
+            <small>Find everything →</small>
+          </a>
+        </div>
       </section>
 
       <section id="about">
         <h2>About</h2>
-        <p>Introduce yourself and your music here.</p>
+        <p>Add Logan's story, recent releases, or a short artist biography here.</p>
       </section>
 
       <section id="contact">
         <h2>Contact</h2>
-        <p>Add booking and social media links here.</p>
+        <p>Booking and enquiries: <a href="mailto:">add-your-email@example.com</a></p>
       </section>
+
+      <footer>
+        <p>© <span id="year"></span> Logan Pepper</p>
+      </footer>
     </main>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
